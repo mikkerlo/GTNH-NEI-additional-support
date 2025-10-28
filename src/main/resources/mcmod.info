@@ -1,0 +1,20 @@
+[
+  {
+    "modid": "gtnhNeiAdditionalSupport",
+    "name": "GTNH NEI Additional Support",
+    "description": "Adds extra NEI bookmark integrations, including the HBM crates GUI.",
+    "version": "${modVersion}",
+    "mcversion": "1.7.10",
+    "authorList": [
+      "mikkerlo"
+    ],
+    "credits": "@mikkerlo",
+    "url": "",
+    "updateUrl": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": [
+      "NotEnoughItems"
+    ]
+  }
+]
